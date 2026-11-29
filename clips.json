@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": "2026-11-28T23:07:06Z",
+ "updated": "2026-11-29T00:37:04Z",
  "channel": {
   "title": "Wolf Clips",
   "url": "https://www.youtube.com/channel/UC2cCOweXSSb-o-y6JBDT1Xw",
@@ -9,6 +9,10 @@
  "counter": "",
  "lead": 5,
  "originals": {
+  "vqhlzkczpWo": {
+   "title": "Family Guy - Dark Humor Compilation | How Do They Get Away With Some of These Jokes?! | Reaction",
+   "creator": "Cliff Beats"
+  },
   "jdaixJMV7L8": {
    "title": "50 INSANE Details In GTA 6",
    "creator": "T5G"
@@ -24,13 +28,20 @@
   "cmaCran_Kc8": {
    "title": "Busting 21 MYTHS In GTA 6",
    "creator": "Jelly"
-  },
-  "vqhlzkczpWo": {
-   "title": "Family Guy - Dark Humor Compilation | How Do They Get Away With Some of These Jokes?! | Reaction",
-   "creator": "Cliff Beats"
   }
  },
  "clips": [
+  {
+   "short": {
+    "id": "uQln0E7sLTo",
+    "title": "Cliff Beats Loses It At Quagmire's Military Dad",
+    "posted": "2026-11-29T00:30:00Z"
+   },
+   "original": {
+    "id": "vqhlzkczpWo",
+    "start": 1268
+   }
+  },
   {
    "short": {
     "id": "viyTvVZBVZU",
