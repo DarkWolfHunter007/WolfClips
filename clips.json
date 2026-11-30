@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": "2026-11-30T02:07:07Z",
+ "updated": "2026-11-30T23:07:06Z",
  "channel": {
   "title": "Wolf Clips",
   "url": "https://www.youtube.com/channel/UC2cCOweXSSb-o-y6JBDT1Xw",
@@ -9,6 +9,10 @@
  "counter": "",
  "lead": 5,
  "originals": {
+  "cmaCran_Kc8": {
+   "title": "Busting 21 MYTHS In GTA 6",
+   "creator": "Jelly"
+  },
   "jdaixJMV7L8": {
    "title": "50 INSANE Details In GTA 6",
    "creator": "T5G"
@@ -21,16 +25,23 @@
    "title": "Zack.D Film Vs Original Videos",
    "creator": "IM Sports"
   },
-  "cmaCran_Kc8": {
-   "title": "Busting 21 MYTHS In GTA 6",
-   "creator": "Jelly"
-  },
   "vqhlzkczpWo": {
    "title": "Family Guy - Dark Humor Compilation | How Do They Get Away With Some of These Jokes?! | Reaction",
    "creator": "Cliff Beats"
   }
  },
  "clips": [
+  {
+   "short": {
+    "id": "95pL4UPHJVE",
+    "title": "Jelly finds the giant crab in GTA 6 🦀",
+    "posted": "2026-11-30T23:00:00Z"
+   },
+   "original": {
+    "id": "cmaCran_Kc8",
+    "start": 33
+   }
+  },
   {
    "short": {
     "id": "om4T21wsN0c",
